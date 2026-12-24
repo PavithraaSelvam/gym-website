@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Online Booking | Golden Era Fitness</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header id="navbar"></header>
+
+<main>
+
+    <!-- PAGE HERO -->
+
+    <section class="page-hero booking-hero">
+
+        <div>
+
+            <span class="section-tag">TAKE THE FIRST STEP</span>
+
+            <h1>ONLINE <span>BOOKING</span></h1>
+
+            <p class="breadcrumb">
+                HOME / <span>ONLINE BOOKING</span>
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOKING INTRO -->
+
+    <section class="content-section black">
+
+        <div class="section-heading">
+
+            <span class="section-tag">BOOK YOUR EXPERIENCE</span>
+
+            <h2>
+                YOUR NEXT STEP
+                <span>STARTS HERE.</span>
+            </h2>
+
+            <p>
+                Interested in joining Golden Era?
+                Fill out the booking form below to request
+                a gym visit or training session.
+            </p>
+
+        </div>
+
+
+        <div class="booking-container">
+
+            <!-- BOOKING INFORMATION -->
+
+            <div class="booking-info">
+
+                <span class="section-tag">Golden Era FITNESS</span>
+
+                <h2>
+                    MAKE YOUR
+                    <span>MOVE.</span>
+                </h2>
+
+                <p>
+                    Explore our gym facilities, meet our trainers
+                    and discover the training options available
+                    at Golden Era.
+                </p>
+
+                <div class="booking-benefits">
+
+                    <div>
+                        <span>01</span>
+                        <h3>CHOOSE YOUR SERVICE</h3>
+                        <p>Select the session you're interested in.</p>
+                    </div>
+
+                    <div>
+                        <span>02</span>
+                        <h3>SELECT YOUR DATE</h3>
+                        <p>Choose a convenient date and time.</p>
+                    </div>
+
+                    <div>
+                        <span>03</span>
+                        <h3>SUBMIT YOUR REQUEST</h3>
+                        <p>Our team can follow up to confirm availability.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOKING FORM -->
+
+            <div class="form-box">
+
+                <span class="section-tag">RESERVE YOUR SESSION</span>
+
+                <h2>BOOK AN APPOINTMENT</h2>
+
+                <form class="website-form">
+
+                    <div class="form-group">
+
+                        <label for="booking-name">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="booking-name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="booking-email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="booking-email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="booking-phone">Phone Number</label>
+
+                        <input
+                            type="tel"
+                            id="booking-phone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="booking-service">Select Service</label>
+
+                        <select
+                            id="booking-service"
+                            name="service"
+                            required
+                        >
+
+                            <option value="">Choose a service</option>
+
+                            <option value="Gym Visit">Gym Visit</option>
+
+                            <option value="Membership Enquiry">
+                                Membership Enquiry
+                            </option>
+
+                            <option value="Personal Training">
+                                Personal Training
+                            </option>
+
+                            <option value="Strength Training">
+                                Strength Training
+                            </option>
+
+                            <option value="Cardio Training">
+                                Cardio Training
+                            </option>
+
+                            <option value="Group Fitness">
+                                Group Fitness
+                            </option>
+
+                            <option value="Other">Other</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="booking-date">Preferred Date</label>
+
+                        <input
+                            type="date"
+                            id="booking-date"
+                            name="date"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="booking-time">Preferred Time</label>
+
+                        <select
+                            id="booking-time"
+                            name="time"
+                            required
+                        >
+
+                            <option value="">Choose a time</option>
+
+                            <option value="06:00 AM">06:00 AM</option>
+                            <option value="07:00 AM">07:00 AM</option>
+                            <option value="08:00 AM">08:00 AM</option>
+                            <option value="09:00 AM">09:00 AM</option>
+                            <option value="10:00 AM">10:00 AM</option>
+                            <option value="04:00 PM">04:00 PM</option>
+                            <option value="05:00 PM">05:00 PM</option>
+                            <option value="06:00 PM">06:00 PM</option>
+                            <option value="07:00 PM">07:00 PM</option>
+                            <option value="08:00 PM">08:00 PM</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="booking-message">
+                            Additional Message
+                        </label>
+
+                        <textarea
+                            id="booking-message"
+                            name="message"
+                            rows="4"
+                            placeholder="Tell us anything else we should know..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="btn btn-gold">
+                        CONTINUE TO PAYMENT
+                    </button>
+
+                    <p class="form-message" aria-live="polite"></p>
+
+                </form>
+
+<div class="bk-payment">
+
+    <button type="button" class="bk-back">← Edit my details</button>
+
+    <h3>RESERVE YOUR <span>SLOT</span></h3>
+    <p class="bk-payment-subtitle">Choose how you would like to pay.</p>
+
+    <div class="bk-payment-options">
+
+        <label class="bk-payment-option">
+            <input type="radio" name="bk-payment-method" value="Pay at the Gym">
+            <i class="bk-opt-ico"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="1.5"/><circle cx="12" cy="12" r="2.5"/></svg></i>
+            <span><strong>Pay at the gym</strong><small>Pay when you arrive</small></span>
+        </label>
+
+        <label class="bk-payment-option">
+            <input type="radio" name="bk-payment-method" value="Online Payment">
+            <i class="bk-opt-ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><path d="M14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg></i>
+            <span><strong>Pay online</strong><small>Scan the QR with any UPI app</small></span>
+        </label>
+
+    </div>
+
+    <div class="bk-qr-area" hidden>
+
+        <img class="bk-qr-img" src="images/upi.png" alt="UPI payment QR code">
+
+        <p class="bk-pay-line">Pay <b>₹500 </b> to <b>Golden Era Fitness</b></p>
+        <p class="bk-pay-line">UPI ID: <b>yourname@upi</b></p>
+
+        <a class="bk-upi-link"
+           href="upi://pay?pa=yourname@upi&amp;pn=Golden%20Era%20Fitness&amp;am=500&amp;cu=INR">
+           On a phone? Open your UPI app
+        </a>
+
+        <span class="bk-cap">Payment screenshot</span>
+
+        <label class="bk-drop" for="bk-screenshot">
+            <svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></svg>
+            <strong>Choose your payment screenshot</strong>
+            <small>or drop it here. PNG, JPG or WEBP, up to 5 MB</small>
+            <em class="bk-drop-name"></em>
+            <input type="file" id="bk-screenshot" accept="image/png,image/jpeg,image/webp" hidden>
+        </label>
+
+    </div>
+
+    <p class="bk-payment-error" aria-live="polite"></p>
+
+    <div class="bk-payment-buttons">
+        <button type="button" class="bk-confirm">COMPLETE MY BOOKING</button>
+    </div>
+
+</div>
+
+<div class="bk-done" aria-live="polite">
+    <svg viewBox="0 0 100 100">
+        <circle pathLength="1" cx="50" cy="50" r="44"/>
+        <path pathLength="1" d="M30 52l14 14 27-30"/>
+    </svg>
+    <h3>BOOKING <span>CONFIRMED!</span></h3>
+    <p class="bk-reference"></p>
+    <ul class="bk-sum"></ul>
+    <p>Thank you for choosing Golden Era Fitness!</p>
+    <button type="button" class="bk-again">BOOK ANOTHER</button>
+</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOKING CTA -->
+
+    <section class="home-cta">
+
+        <span class="section-tag">Golden Era FITNESS</span>
+
+        <h2>
+            YOUR JOURNEY.
+            <span>YOUR STRENGTH.</span>
+        </h2>
+
+        <p>
+            Take the first step towards an active
+            and healthy lifestyle.
+        </p>
+
+        <a href="contact.html" class="btn btn-gold">
+            CONTACT US
+        </a>
+
+    </section>
+
+</main>
+
+<footer id="footer"></footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
